@@ -1,0 +1,7 @@
+tinystories/*
+models/*
+data/*
+tinystories/*
+.vscode/*
+__pycache__/*
+wandb/*
